@@ -26,29 +26,21 @@ public class Pet
           } else {
             System.out.println("You are too full to eat more.");
           }
-        Hunger += 10;
-         System.out.println("New Hunger Level is: " + Hunger);
-        }
-        public void starve()
-        {
-        Hunger -= 10;
-         System.out.println("New Hunger Level is: " + Hunger);
-        }
       public void entertainment()
         {
         if (Joy < 100) {
             Joy += 10;
             System.out.println("New Joy Level is: " + Joy);
-          } else {
+          }
+        if (Joy < -100) {
+          System.out.println("You are already very sad.");
+        }
+        else {
             System.out.println("You are already very happy.");
           }
-        Joy += 10;
-         System.out.println("New Joy Level is: " + Joy);
-        }
       public void sleep()
         {
           if (Sleep < 100) {
-            Sleep += 10;
             System.out.println("New Sleep Level is: " + Sleep);
           } else {
             System.out.println("You are already well rested.");

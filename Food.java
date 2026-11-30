@@ -11,22 +11,20 @@ public void setName(String name) {
     Name = name;
 }
 
-public String getEffect() {
+public int [] getEffect() {
     return Effect;
 }
 
-public void setEffect(String effect) {
+public void setEffect(int [] effect) {
     Effect = effect;
 }
 
-public Food(String name, String effect) {
+public Food(String name, int [] effect) {
     Name = name;
     Effect = effect;
 }
 
-private String Effect;
-
-public Food(String[] effect, String name) {
+public Food(int [] effect, String name) {
     Effect = effect;
     Name = name;
 }
@@ -37,4 +35,8 @@ public String getFood() {
     
 }
 
+public Food() {
+    Name = getFood();
+    Effect = getEffect();
+}
 }

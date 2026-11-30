@@ -12,7 +12,6 @@ public class MyGUI extends JFrame {
     JLabel imageLabel = new JLabel("Dog");
     Pet p = new Pet();
     Food f = new Food();
-    f.getFood();
     JButton button1 = new JButton("Feed");
     JLabel output1 = new JLabel("Hunger");
     //Create a timer to do something every x milliseconds 
@@ -75,7 +74,7 @@ public class MyGUI extends JFrame {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
         p.feed();
-        output3.setText("Joy" + p.getHunger());
+        output3.setText("Joy" + p.getJoy());
     }
 });
     JButton button4 = new JButton("Sleep");
@@ -86,7 +85,7 @@ public class MyGUI extends JFrame {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
         p.feed();
-        output4.setText("Sleep" + p.getHunger());
+        output4.setText("Sleep" + p.getSleep());
     }
 });
 
