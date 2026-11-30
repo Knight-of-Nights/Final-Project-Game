@@ -26,6 +26,7 @@ public class Pet
           } else {
             System.out.println("You are too full to eat more.");
           }
+        }
       public void entertainment()
         {
         if (Joy < 100) {
@@ -38,9 +39,10 @@ public class Pet
         else {
             System.out.println("You are already very happy.");
           }
+        }
       public void sleep()
         {
-          if (Sleep < 100) {
+          if (Sleep < 200) {
             System.out.println("New Sleep Level is: " + Sleep);
           } else {
             System.out.println("You are already well rested.");

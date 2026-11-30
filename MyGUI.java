@@ -23,8 +23,8 @@ public class MyGUI extends JFrame {
     public void actionPerformed(ActionEvent e) {
         //  call some method to do something
        // if(work done)    timer.stop();   
-       p.starve();
-       output1.setText("Hunger" + p.getHunger());
+       //p.starve();
+      // output1.setText("Hunger" + p.getHunger());
        
     } };
     //create timer which calls the tick method each second (1000ms)
@@ -73,7 +73,7 @@ public class MyGUI extends JFrame {
     button3.addActionListener(new ActionListener() {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
-        p.feed();
+        p.entertainment();
         output3.setText("Joy" + p.getJoy());
     }
 });
@@ -81,10 +81,10 @@ public class MyGUI extends JFrame {
     JLabel output4 = new JLabel("Sleep");
     add(output4);
     add(button4);
-    button3.addActionListener(new ActionListener() {
+    button4.addActionListener(new ActionListener() {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
-        p.feed();
+        p.sleep();
         output4.setText("Sleep" + p.getSleep());
     }
 });
