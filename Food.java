@@ -1,7 +1,12 @@
 public class Food {
     
-private String [] Food = {"Small Berry", "Medium Berry", "Large Berry", "Pizza", "Large Pizza", "Extra Large Pizza", "Extra Cheesy Pizza", "Burger", "Cheeseburger", "Milk", "Soda", "Cheese Slice", "Cheese Wedge", "Cheese Wheel", "Chicken", ""};
-private int [] Effect = {5, 10, 15, 15, 20, 25, 5, 10, 15, 5, 10, 15};
+private String [] Food = {"Small Berry", "Medium Berry", "Large Berry", "Pizza", "Large Pizza", "Extra Large Pizza", "Extra Cheesy Pizza", "Burger", "Cheeseburger", "Milk", "Soda", "Cheese Slice", "Cheese Wedge", "Cheese Wheel", "Chicken", "Shrimp"};
+private int [] EffectHunger = {5, 10, 15, 15, 20, 25, 5, 10, 15, 5, 10, 15, 20, 30, 15, 10, };
+//private int [] EffectJoy = { , }
+//private int [] EffectSleep = { , }
+//private int [] EffectHealth = { , }
+//private int [] EffectAnger = { , }
+//private int [] EffectSanity = { , }
 private String Name; 
 public String getName() {
     return Name;
@@ -11,21 +16,21 @@ public void setName(String name) {
     Name = name;
 }
 
-public int [] getEffect() {
-    return Effect;
+public int [] getEffectHunger() {
+    return EffectHunger;
 }
 
-public void setEffect(int [] effect) {
-    Effect = effect;
+public void setEffectHunger(int [] effectHunger) {
+    EffectHunger = effectHunger;
 }
 
 public Food(String name, int [] effect) {
     Name = name;
-    Effect = effect;
+    EffectHunger = effect;
 }
 
 public Food(int [] effect, String name) {
-    Effect = effect;
+    EffectHunger = effect;
     Name = name;
 }
 
@@ -37,6 +42,6 @@ public String getFood() {
 
 public Food() {
     Name = getFood();
-    Effect = getEffect();
+    EffectHunger = getEffectHunger();
 }
 }

@@ -43,11 +43,11 @@ public class Pet
       public void sleep()
         {
           if (Sleep < 200) {
+            Sleep += 100;
             System.out.println("New Sleep Level is: " + Sleep);
           } else {
             System.out.println("You are already well rested.");
           }
-        Sleep += 100;
          System.out.println("New Sleep Level is: " + Sleep);
         }
   // Add 3 simple methods for the pet with no arguments
