@@ -33,6 +33,7 @@ public class MyGUI extends JFrame {
     };
 
 
+    
     // Constructor sets up GUI
     public MyGUI() {
         // set up this inherited JFrame

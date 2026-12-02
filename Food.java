@@ -24,13 +24,13 @@ public void setEffectHunger(int [] effectHunger) {
     EffectHunger = effectHunger;
 }
 
-public Food(String name, int [] effect) {
+public Food(String name, int [] effect1) {
     Name = name;
-    EffectHunger = effect;
+    EffectHunger = effect1;
 }
 
-public Food(int [] effect, String name) {
-    EffectHunger = effect;
+public Food(int [] effect1, String name) {
+    EffectHunger = effect1;
     Name = name;
 }
 
