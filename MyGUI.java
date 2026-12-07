@@ -9,7 +9,7 @@ import java.awt.*;        // colors
 
 public class MyGUI extends JFrame {
     // add GUI components as instance variables
-    JLabel imageLabel = new JLabel("Dog");
+    JLabel imageLabel = new JLabel("Gib");
     Pet p = new Pet();
     Food f = new Food();
     //Create a timer to do something every x milliseconds 
@@ -48,8 +48,11 @@ public class MyGUI extends JFrame {
     imageLabel.setIcon(new ImageIcon(scaledImg));
     add(imageLabel);
 
+    JLabel output5 = new JLabel("Health: " + p.getHealth());
+    add(output5);
+
     JButton button1 = new JButton("Feed");
-    JLabel output1 = new JLabel("Hunger");
+    JLabel output1 = new JLabel("Hunger: " + p.getHunger());
     add(output1);
     add(button1);
     button1.addActionListener(new ActionListener() {
@@ -90,6 +93,8 @@ public class MyGUI extends JFrame {
         output4.setText("Sleep: " + p.getSleep());
     }
 });
+    JButton button5 = new JButton("Combat");
+    add(button5);
 }
     public static void main(String[] args) {
          // call constructor to set up GUI
