@@ -12,8 +12,6 @@ public class MyGUI extends JFrame {
     JLabel imageLabel = new JLabel("Dog");
     Pet p = new Pet();
     Food f = new Food();
-    JButton button1 = new JButton("Feed");
-    JLabel output1 = new JLabel("Hunger");
     //Create a timer to do something every x milliseconds 
     private Timer timer;
     // Call initTimer() from the constructor or main after creating obj
@@ -33,7 +31,6 @@ public class MyGUI extends JFrame {
     };
 
 
-    
     // Constructor sets up GUI
     public MyGUI() {
         // set up this inherited JFrame
@@ -45,26 +42,30 @@ public class MyGUI extends JFrame {
         
         // set up GUI
 
-    JButton button1 = new JButton("Hunger");
-    JLabel output1 = new JLabel("Feed");
+        // Scaled Image is better!
+    ImageIcon img =  new ImageIcon("Gib.png");
+    Image scaledImg = img.getImage().getScaledInstance(200, 200, Image.SCALE_DEFAULT);
+    imageLabel.setIcon(new ImageIcon(scaledImg));
+    add(imageLabel);
+
+    JButton button1 = new JButton("Feed");
+    JLabel output1 = new JLabel("Hunger");
     add(output1);
     add(button1);
     button1.addActionListener(new ActionListener() {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
         p.feed();
-        output1.setText("Hunger" + p.getHunger());
+        output1.setText("Hunger: " + p.getHunger());
     }
 }); 
-    JButton button2 = new JButton("Hunger");
-    JLabel output2 = new JLabel("Feed");
-    add(output2);
+    JButton button2 = new JButton("Feed Random Food");
     add(button2);
     button2.addActionListener(new ActionListener() {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
-        p.feed();
-        output2.setText("Hunger" + p.getHunger());
+        p.randomfeed();
+        output1.setText("Hunger: " + p.getHunger());
     }
 }); 
     JButton button3 = new JButton("Play");
@@ -75,7 +76,7 @@ public class MyGUI extends JFrame {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
         p.entertainment();
-        output3.setText("Joy" + p.getJoy());
+        output3.setText("Joy: " + p.getJoy());
     }
 });
     JButton button4 = new JButton("Sleep");
@@ -86,22 +87,10 @@ public class MyGUI extends JFrame {
     public void actionPerformed(ActionEvent e)  {
         // what to do on click
         p.sleep();
-        output4.setText("Sleep" + p.getSleep());
+        output4.setText("Sleep: " + p.getSleep());
     }
 });
-
-
-
-    // Scaled Image is better!
-    ImageIcon img =  new ImageIcon("dog.png");
-    Image scaledImg = img.getImage().getScaledInstance(200, 200, Image.SCALE_DEFAULT);
-    imageLabel.setIcon(new ImageIcon(scaledImg));
-    add(imageLabel);
-    
-    
-        
-    }
-    
+}
     public static void main(String[] args) {
          // call constructor to set up GUI
          MyGUI g = new MyGUI();

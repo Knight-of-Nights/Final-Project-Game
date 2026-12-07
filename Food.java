@@ -24,24 +24,24 @@ public void setEffectHunger(int [] effectHunger) {
     EffectHunger = effectHunger;
 }
 
-public Food(String name, int [] effect1) {
+public Food(String name, int [] effectHunger) {
     Name = name;
-    EffectHunger = effect1;
+    EffectHunger = effectHunger;
 }
 
-public Food(int [] effect1, String name) {
-    EffectHunger = effect1;
+public Food(int [] effectHunger, String name) {
+    EffectHunger = effectHunger;
     Name = name;
 }
 
-public String getFood() {
+public String getRandomFood() {
     int randomIndex = (int) (Math.random() * Food.length);
     return Food[randomIndex];
     
 }
 
 public Food() {
-    Name = getFood();
+    Name = getRandomFood();
     EffectHunger = getEffectHunger();
 }
 }

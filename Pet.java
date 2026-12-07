@@ -27,6 +27,15 @@ public class Pet
             System.out.println("You are too full to eat more.");
           }
         }
+        public void randomfeed()
+        {
+          if (Hunger < 250) {
+            Hunger += f.getEffectHunger()[0];
+            System.out.println("New Hunger Level is: " + Hunger);
+          } else {
+            System.out.println("You are too full to eat more.");
+          }
+        }
       public void entertainment()
         {
         if (Joy < 100) {
